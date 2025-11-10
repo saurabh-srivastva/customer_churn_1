@@ -1,0 +1,66 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.class
+
+# Environment files
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# macOS files
+.DS_Store
+
+# Logs
+*.log
+logs/
+nohup.out
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Model and data files
+*.pkl
+*.joblib
+*.h5
+*.csv
+
+# Temporary files
+*.bak
+*.tmp
+*.orig
+
+# Build and distribution directories
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Docker files
+*.pid
+docker-compose.override.yml
+
+# Test and coverage
+.coverage
+htmlcov/
+.cache/
+pytest_cache/
+.tox/
+nosetests.xml
+junit.xml
+coverage.xml
+
+# GitHub Actions workflow artifacts
+*.report.xml
+
+# Render/Deployment artifacts
+render.yaml

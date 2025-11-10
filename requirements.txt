@@ -1,0 +1,17 @@
+# Core libraries
+pandas
+numpy
+scikit-learn
+
+# API framework
+Flask
+
+# For CI/CD and testing
+pytest
+unittest-xml-reporting
+
+# For deployment
+gunicorn
+
+# Optional (used in Render and Docker environments)
+requests
